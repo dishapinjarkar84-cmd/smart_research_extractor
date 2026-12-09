@@ -61,14 +61,22 @@ This first version uses text extraction, headings, regular expressions and keywo
 
 ```text
 smart_research_extractor/
+│
 ├── app.py
 ├── requirements.txt
 ├── README.md
+│
 ├── templates/
 │   ├── index.html
+│   ├── login.html
+│   ├── register.html
+│   ├── dashboard.html
+│   ├── how_it_works.html
 │   └── result.html
+│
 └── static/
     ├── style.css
+    ├── images/
     └── script.js
 ```
 
@@ -81,4 +89,10 @@ smart_research_extractor/
 
 
 ## Login and registration
-The app now includes optional user registration and login. Accounts are stored in a local SQLite database (`users.db`) and passwords are stored as secure password hashes. Uploading and viewing the existing pages remain available without login in this first stage. Keep `users.db` private and do not use the development secret key for a public deployment.
+## Login and Registration
+
+The Smart Research Extractor includes a compulsory user login and registration system. Users must register for an account or log in before accessing the website's features.
+
+User accounts are stored in a local SQLite database (`users.db`), and passwords are stored as secure password hashes. The login system helps protect access to the document analysis features and user dashboard.
+
+**Note:** The database and secret key must be configured securely before public deployment.
